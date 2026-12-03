@@ -1,7 +1,7 @@
 {
-  "version": "0.0.4",
+  "version": "0.0.5",
   "dependencies": {
-    "@calcit/procs": "0.57.0"
+    "@calcit/procs": "0.58.0"
   },
   "scripts": {
     "compile": "calcit js",
